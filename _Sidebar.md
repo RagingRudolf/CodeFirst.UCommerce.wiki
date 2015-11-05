@@ -1,2 +1,2 @@
 1. Getting started
- * [Get CodeFirst](https://github.com/RagingRudolf/CodeFirst.UCommerce/wiki/Get-CodeFirst)
+ * [Get CodeFirst into your project](https://github.com/RagingRudolf/CodeFirst.UCommerce/wiki/Get-CodeFirst)
